@@ -28,7 +28,7 @@ obj = {
 			dataIndex: 'name',
 			header: 'name',
 			sortable: true,
-			editor: {},
+			editor: {xtype:'textfield'},
 			extraExtEditor: {},
 			renderer: extraExt.grid.renderers.default
 
