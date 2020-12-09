@@ -28,19 +28,33 @@ obj = {
 			dataIndex: 'name',
 			header: 'name',
 			sortable: true,
-			editor: {xtype:'textfield'},
+			editor: {xtype: 'textfield'},
 			extraExtEditor: {},
 			renderer: extraExt.grid.renderers.default
 
 		},
+		{
+			dataIndex: 'CONTROL',
+			header: 'CONTROL',
+			extraExtRenderer: {
+				controls: [
+					{
+						action: 'test',
+						icon: 'far fa-arrow-alt-from-left',
+						cls: 'test-cls'
+					}
+				],
+			},
+			renderer: extraExt.grid.renderers.CONTROL,
+		},
 	],
 	extraExtSearch: true,//Включает поиск
-    searchKey:'query', // ключ для поиска
+	searchKey: 'query', // ключ для поиска
 	extraExtUpdate: true,//Включает форму обновления
 	extraExtCreate: true,//Включает кнопку создания
-    extraEditor: extraExt.grid.editor.xtype,//xtype окна редактора
+	extraEditor: extraExt.grid.editor.xtype,//xtype окна редактора
 	extraExtDelete: true,//Включает удаление 
-    requestDataType:'form',
+	requestDataType: 'form',
 	action: 'element/snippet/getlist', //стандартный action
 	create_action: 'element/snippet/create', // путь к процессору создания нового элемента
 	save_action: 'element/snippet/update', //стандартный save_action
@@ -61,6 +75,9 @@ obj = {
 	sortDir: 'desc',
 	requestDataType: 'form',
 	fields: ['id', 'name'],
+    test:function(){
+    
+    }
 	// url: MODx.config.connector_url, //по умолчанию
 }
 ```
