@@ -33,15 +33,17 @@ obj = {
 			renderer: extraExt.grid.renderers.default
 
 		},
-		{
+		{// столбец с кнопками упарвления
 			dataIndex: 'CONTROL',
 			header: 'CONTROL',
 			extraExtRenderer: {
 				controls: [
 					{
 						action: 'test',
-						icon: 'far fa-arrow-alt-from-left',
-						cls: 'test-cls'
+						icon: 'far fa-arrow-alt-from-left',//класс Fontavesome или любой html текст
+                        text:'',
+                        type: 'button',// button or link
+						cls: '' // custom class for li
 					}
 				],
 			},
@@ -63,6 +65,7 @@ obj = {
 	keyField: 'id',//устанавливает столбец id для сроки
 	addMenu: function(m, grid, rowIndex) { //замена стандартного getMenu
 		m.push({
+            icon:'<i class="fas fa-university"></i>', // иконка пункта меню
 			text: 'текст',
 			grid: grid,
 			rowIndex: rowIndex,
