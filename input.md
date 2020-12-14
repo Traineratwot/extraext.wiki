@@ -11,3 +11,9 @@
 0) **modCombo**  xtype: "extraExt-modCombo"
 
    селектор с одиночным выбором
+0) **browser**  xtype: "extraExt-browser"
+   
+    расширение стандартного Modx.combo.browser
+0) **popup**  xtype: "extraExt-popup"
+   
+    новый input облегчающий работы с полями где хотелось бы использовать несколько полей сразу 
