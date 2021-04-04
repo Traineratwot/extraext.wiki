@@ -65,4 +65,27 @@
 ```
 Список зарегистрированных xtype'oв `extraExt.xTypes`
 
+```JSON
+[
+  "extraExt-modCombo",
+  "extraExt-modComboSuper",
+  "extraExt-search",
+  "extraExt-popup",
+  "extraExt-infinity",
+  "extraExt-ColorPicker",
+  "extraExt-window",
+  "extraExt-popupWindow",
+  "extraExt-infinityWindow",
+  "extraExt-grid",
+  "extraExt-grid-editor",
+  "extraExt-tabs",
+  "extraExt-form",
+  "extraExt-browser",
+  "extraExt-browser-browser",
+  "extraExt-browser-View",
+  "[object Object]",
+  "extraExt-browser-Window",
+  "easypack-lexicon-window"
+]
+```
 
