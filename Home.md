@@ -19,10 +19,6 @@
 		//Основной контроллер
 		class ExtraextIndexManagerController extends extraExtManagerController
 		{
-
-			public $componentName = 'компонент'; // название компонента так как называется его папка в assets/components/
-			public $devMode = TRUE;
-
 			public function getPageTitle()
 			{
 				return 'Page title';
