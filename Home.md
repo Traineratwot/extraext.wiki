@@ -27,10 +27,11 @@
 			{
 				return 'Page title';
 			}
-
+                        
 
 			public function loadCustomCssJs()
 			{
+                                $this->setFavicon('Cсылка на картинку')
 				$this->addJavascript('https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js', null, TRUE); //кеширование сторонних скриптов. кеш храниться в assets/cache
 				$this->addJavascript('js/mgr/script.js', $this->componentUrl); //подключение своего скрипта 
 				$this->addJCss('css/mgr/style.css', $this->componentUrl); //подключение своего скрипта 
