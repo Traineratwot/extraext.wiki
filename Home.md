@@ -84,7 +84,6 @@
   "extraExt-browser-browser",
   "extraExt-browser-View",
   "extraExt-browser-Window",
-  "easypack-lexicon-window"
 ]
 ```
 
