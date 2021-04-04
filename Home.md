@@ -83,7 +83,6 @@
   "extraExt-browser",
   "extraExt-browser-browser",
   "extraExt-browser-View",
-  "[object Object]",
   "extraExt-browser-Window",
   "easypack-lexicon-window"
 ]
