@@ -1,4 +1,4 @@
-*для активации необходима добавить модуль _GoogleCharts_ *
+**для активации необходима добавить модуль _GoogleCharts_**
 ```php
 // ExtraextIndexManagerController
 public function loadCustomCssJs()
