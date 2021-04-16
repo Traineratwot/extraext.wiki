@@ -6,6 +6,9 @@ var a = {
 	xtype: extraExt.google.charts.line.xtype,
 	layout: 'anchor',
 	action: 'chart',
+        dateFormat:'YYYYMMDD',
+        columns:[],
+        data:[],
 	url: extraextConnectorUrl,
 }
 ```
