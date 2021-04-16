@@ -1,3 +1,13 @@
+*для активации необходима добавить модуль _GoogleCharts_ *
+```php
+// ExtraextIndexManagerController
+public function loadCustomCssJs()
+			{
+				$this->addComponent(extraExtManagerController::GoogleChars);
+				....
+			}
+```
+
 Особенности
  - Использует открытую библиотеку [GoogleCharts](https://developers.google.com/chart/interactive/docs?hl=ru)
 
