@@ -14,6 +14,7 @@ var a = {
  - extraExt.google.charts.pie.xtype
  - extraExt.google.charts.area.xtype
  - extraExt.google.charts.annotation.xtype
+
 для работы с процессорами нужно возвращать данные в специальном формате
 ```php
 <?php
